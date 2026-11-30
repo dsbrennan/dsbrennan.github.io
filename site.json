@@ -1,4 +1,5 @@
 {
+    "template": "templates/home.html",
     "data": [
         "data/profile.json"
     ],
@@ -53,5 +54,5 @@
             "template": "templates/publications.html"
         }
     ],
-    "footer":"Content © {{ profile.name}}. Site design, templates, and pipeline by Claude Code through agentic engineering, to his architecture and direction. Last updated {{ build.date }}."
+    "footer": "Content © {{ profile.name}}. Site design, templates, and pipeline by Claude Code through agentic engineering, to his architecture and direction. Last updated {{ build.date }}."
 }
