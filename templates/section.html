@@ -1,0 +1,31 @@
+{% set section = {"id": block.id, "title": block.data.get("title") or block.title or "", "data": block.data.data} %}
+<section id="{{ section.id }}" class="cv-section" aria-labelledby="{{ section.id }}-title">
+  <h2 class="cv-section-title" id="{{ section.id }}-title">{{ section.title | tex }}</h2>
+  {% for item in section.data %}
+    <article class="cv-entry">
+      <header class="cv-entry-head">
+        <h3 class="cv-entry-title">{{ item.title | tex }}</h3>
+        {% if item.subtitle is defined and item.subtitle %}
+          {% if item.subtitle is url %}
+            <a class="cv-entry-date cv-entry-link" href="{{ item.subtitle }}" target="_blank" rel="noopener noreferrer">{{ icon("github" if "github.com" in item.subtitle else "link-45deg") }}<span>{{ item.subtitle | pretty_url }}</span></a>
+          {% else %}
+            <span class="cv-entry-date">{{ item.subtitle | tex }}</span>
+          {% endif %}
+        {% endif %}
+      </header>
+      {% if item.taglines is defined and item.taglines %}
+        <ul class="cv-entry-taglines">
+          {% for line in item.taglines %}
+            <li>{{ line | tex }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% if item.tagline is defined and item.tagline %}
+        <p class="cv-entry-taglines">{{ item.tagline | tex }}</p>
+      {% endif %}
+      {% for paragraph in (item.content if item.content is defined else []) %}
+        <p class="cv-entry-body">{{ paragraph | tex }}</p>
+      {% endfor %}
+    </article>
+  {% endfor %}
+</section>

@@ -1,0 +1,37 @@
+{% set pubs = block.data %}
+{% set stat_labels = {"journal": "Journal papers", "chapter": "Book chapters", "conference": "Conference papers"} %}
+<header id="{{ block.id }}" class="hero{{ ' hero-with-image' if profile.image else '' }}">
+  {% if profile.image %}
+    <img class="hero-image" src="{{ profile.image }}" alt="Portrait of {{ profile.name | plain }}" width="160" height="160">
+  {% endif %}
+  <div class="hero-text">
+    <p class="hero-kicker">Curriculum Vitae</p>
+    <h1 class="hero-name">{{ profile.name | tex }}</h1>
+    <p class="hero-position">{{ profile.position | tex }}</p>
+    <ul class="hero-links">
+      {% for link in profile.links %}
+        <li>
+          <a href="{{ link.url }}" rel="noopener me">
+            {% if link.icon is defined and link.icon %}
+              {{ icon(link.icon) }}
+            {% endif %}
+            <span>{{ link.name | tex }}</span>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="hero-body">
+    {% for paragraph in profile.summary %}
+      <p class="hero-summary">{{ paragraph | tex }}</p>
+    {% endfor %}
+    {% if pubs.total is defined %}
+      <dl class="hero-stats">
+        <div><dt>Publications</dt><dd>{{ pubs.total }}</dd></div>
+        {% for type in pubs.types if type.key in stat_labels %}
+          <div><dt>{{ stat_labels[type.key] }}</dt><dd>{{ type.count }}</dd></div>
+        {% endfor %}
+      </dl>
+    {% endif %}
+  </div>
+</header>
