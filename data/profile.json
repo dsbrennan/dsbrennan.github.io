@@ -1,19 +1,26 @@
 {
     "name": "Dr Daniel Stephen Brennan",
     "position": "Postdoctoral Research Associate",
-    "email": "cv@danbrennan.co.uk",
     "image": "static/assets/profile.jpg",
     "links": [
         {
-            "name": "github",
+            "name":"Email",
+            "icon":"envelope-at",
+            "url":"mailto:cv@danbrennan.co.uk"
+        },
+        {
+            "name": "GitHub",
+            "icon":"github",
             "url": "https://github.com/dsbrennan"
         },
         {
-            "name": "googlescholar",
+            "name": "Google Scholar",
+            "icon":"mortarboard-fill",
             "url": "https://scholar.google.com/citations?user=lv0nCXYAAAAJ"
         },
         {
-            "name": "orcid",
+            "name": "ORCID",
+            "icon":"person-badge-fill",
             "url": "https://orcid.org/0009-0001-7223-3431"
         }
     ],
