@@ -1,0 +1,32 @@
+{
+    "profile": "data/profile.json",
+    "navigation": [
+        {
+            "Education": "data/education.json"
+        },
+        {
+            "Skills": "data/skills.json"
+        },
+        {
+            "Research": "data/research.json"
+        },
+        {
+            "Industry": "data/industry.json"
+        },
+        {
+            "Teaching": "data/teaching.json"
+        },
+        {
+            "Talks": "data/talks.json"
+        },
+        {
+            "Visits": "data/visits.json"
+        },
+        {
+            "Software": "data/visits.json"
+        },
+        {
+            "Publications": "data/publications.json"
+        }
+    ]
+}
