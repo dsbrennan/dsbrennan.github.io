@@ -1,32 +1,56 @@
 {
-    "profile": "data/profile.json",
-    "navigation": [
+    "data": [
+        "data/profile.json"
+    ],
+    "blocks": [
         {
-            "Education": "data/education.json"
+            "data": "data/publications.bib",
+            "template": "templates/profile.html"
         },
         {
-            "Skills": "data/skills.json"
+            "title": "Education",
+            "data": "data/education.json",
+            "template": "templates/section.html"
         },
         {
-            "Research": "data/research.json"
+            "title": "Skills",
+            "data": "data/technical.json",
+            "template": "templates/section.html"
         },
         {
-            "Industry": "data/industry.json"
+            "title": "Research",
+            "data": "data/research.json",
+            "template": "templates/section.html"
         },
         {
-            "Teaching": "data/teaching.json"
+            "title": "Industry",
+            "data": "data/industry.json",
+            "template": "templates/section.html"
         },
         {
-            "Talks": "data/talks.json"
+            "title": "Teaching",
+            "data": "data/teaching.json",
+            "template": "templates/section.html"
         },
         {
-            "Visits": "data/visits.json"
+            "title": "Talks",
+            "data": "data/talks.json",
+            "template": "templates/section.html"
         },
         {
-            "Software": "data/visits.json"
+            "title": "Visits",
+            "data": "data/visits.json",
+            "template": "templates/section.html"
         },
         {
-            "Publications": "data/publications.json"
+            "title": "Software",
+            "data": "data/software.json",
+            "template": "templates/section.html"
+        },
+        {
+            "title": "Publications",
+            "data": "data/publications.bib",
+            "template": "templates/publications.html"
         }
     ]
 }
