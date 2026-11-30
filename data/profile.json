@@ -2,6 +2,7 @@
     "name": "Dr Daniel Stephen Brennan",
     "position": "Postdoctoral Research Associate",
     "email": "cv@danbrennan.co.uk",
+    "image": "static/assets/profile.jpg",
     "links": [
         {
             "name": "github",
@@ -16,7 +17,7 @@
             "url": "https://orcid.org/0009-0001-7223-3431"
         }
     ],
-    "summary":[
+    "summary": [
         "I am currently the lead postdoctoral researcher on the ROSEHIPS EPSRC Programme Grant in the Dynamics Research Group, specialising in graph-based machine learning for Population-based Structural Health Monitoring (PBSHM). I have 14 years' prior experience in industry as the founder and technical director of a bespoke software company. My expertise spans network science, graph neural networks, software engineering practices, and data architecture."
     ]
 }
