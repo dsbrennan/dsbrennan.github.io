@@ -52,5 +52,6 @@
             "data": "data/publications.bib",
             "template": "templates/publications.html"
         }
-    ]
+    ],
+    "footer":"Content © {{ profile.name}}. Site design, templates, and pipeline by Claude Code through agentic engineering, to his architecture and direction. Last updated {{ build.date }}."
 }
