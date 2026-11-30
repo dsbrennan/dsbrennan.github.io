@@ -15,7 +15,7 @@
         {
             "title": "Skills",
             "data": "data/technical.json",
-            "template": "templates/section.html"
+            "template": "templates/skills.html"
         },
         {
             "title": "Research",
