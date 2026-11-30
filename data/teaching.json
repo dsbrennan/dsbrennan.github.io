@@ -1,0 +1,15 @@
+{
+    "title": "Teaching Experience",
+    "data": [
+        {
+            "title": "MAC 233 & MAC 218: e-bike gearbox design modules",
+            "subtitle": "2023 - 2026",
+            "taglines": [
+                "School of Mechanical, Aerospace and Civil Engineering, University of Sheffield, UK"
+            ],
+            "content": [
+                "Designed the proof-of-concept system and reference code (2023/24), then designed the curriculum, course content, student worksheets, and GTA handouts for the Arduino content during the academic years 2024/25 and 2025/26. Delivered the teaching to over 250 students each academic year. Developed an independent oracle system to monitor the inputs and outputs from the student code to ensure the safety principles were being adhered to and to intervene when required."
+            ]
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "title": "Invited Talks",
+    "data": [
+        {
+            "title": "A Network of Physical Structures",
+            "subtitle": "September 2025",
+            "taglines": [
+                "Northeastern University, USA"
+            ]
+        },
+        {
+            "title": "Population-based Structural Health Monitoring: The Network of Structures",
+            "subtitle": "October 2024",
+            "taglines": [
+                "Northeastern University, USA"
+            ]
+        },
+        {
+            "title": "Graph Neural Networks for Population-based Structural Health Monitoring",
+            "subtitle": "March 2024",
+            "taglines": [
+                "University of Sheffield, UK",
+                "Workshop Series: Geometry and Graphs for Machine Learning"
+            ]
+        },
+        {
+            "title": "Structural similarity matching within Population-based SHM",
+            "subtitle": "September 2023",
+            "taglines": [
+                "Politecnico di Torino, Italy",
+                "Seminar Series: Structural Health Monitoring: A Machine Learning Perspective"
+            ]
+        }
+    ]
+}

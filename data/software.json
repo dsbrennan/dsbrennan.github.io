@@ -1,0 +1,33 @@
+{
+    "title": "Selected Open-Source Software",
+    "data": [
+        {
+            "title": "Project Keystone",
+            "subtitle": "https://github.com/dynamics-research-group/project-keystone",
+            "content": [
+                "An Infrastructure Management System (IMS) powered by Population-based Structural Health Monitoring (PBSHM). Built as a technology demonstrator of PBSHM methods and algorithms in an industry-focused package. Lead developer and system architect: set the architecture and coding standards, led Scrum planning for team members, and reviewed other developers' code. Delivered to key ROSEHIPS industry partners."
+            ]
+        },
+        {
+            "title": "PBSHM Schema",
+            "subtitle": "https://github.com/dynamics-research-group/pbshm-schema",
+            "content": [
+                "A JSON Schema for validating PBSHM data. The schema covers channel, feature, and Irreducible Element (IE) model data. Sole developer and data architect: defined the data requirements for channel and feature data, and designed the IE model language, which subsequently became a core part of the schema."
+            ]
+        },
+        {
+            "title": "PBSHM Core",
+            "subtitle": "https://github.com/dynamics-research-group/pbshm-flask-core",
+            "content": [
+                "A minimal Flask application designed to be at the centre of the PBSHM technology stack, handling users, security, authentication, initialisation, layouts, schema-validated data access, and a module system for extending functionality. Primary developer and system architect: designed and developed the core application, authentication, and layout framework."
+            ]
+        },
+        {
+            "title": "PBSHM Framework",
+            "subtitle": "https://github.com/dynamics-research-group/pbshm-framework",
+            "content": [
+                "A research-focused configuration of PBSHM Core with key published research modules set up to enable researchers to work on PBSHM Schema data; the research counterpart to Project Keystone. Lead developer and system architect: designed and developed the initial application, and later reviewed and merged contributing developers' code."
+            ]
+        }
+    ]
+}

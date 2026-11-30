@@ -1,0 +1,389 @@
+@inproceedings{advancing-pear,
+  title = {Advancing {{PEAR}}: {{Development}} of a {{Bridge Benchmark Datasets}} for {{PBSHM Research}}},
+  booktitle = {13th {{International Conference}} on {{Structural Health Monitoring}} of {{Intelligent Infrastructure}}},
+  author = {O'Higgins, Connor and Gowdridge, Tristan and Hester, David and Worden, Keith and Brennan, Daniel S},
+  year = 2025,
+  abstract = {Population-Based Structural Health Monitoring (PBSHM) is an emerging field in Structural Health Monitoring that leverages data from multiple structures to enhance the assessment of individual structures. Unlike traditional SHM, which generally relies on data from a single structure, PBSHM utilises collective knowledge from a population to facilitate increasing the knowledge on an individual structure. Transfer learning enables the inference from a source structure to a target structure within the population. One of the limitations of this method is that a lot of transfer-learning methods require data models that are trained using substantial amounts of high-quality data which can be difficult to obtain. To support PBSHM research, the concept of the Population-based SHM Engineered Asset Resource (PEAR) has been introduced. PEAR is conceptualised as a benchmark dataset containing semi-realistic structures and associated data intended to drive the development and validation of PBSHM methodologies. This work advances the PEAR prototype by developing complete populations for two types of bridges, along with their associated data. The pipelines for generating these populations are presented, detailing how they produce structural data and PBSHM-specific models. Additionally, a simple analysis of the generated populations is conducted, demonstrating their utility in PBSHM research and showcasing the potential of PEAR as a resource for current and future PBSHM research.},
+  langid = {english}
+}
+
+@inproceedings{brealy-gp-wind-farm,
+  title = {On Additive Gaussian Processes for Wind Farm Power Prediction},
+  booktitle = {Proceedings of the 10th International Operational Modal Analysis Conference ({{IOMAC}} 2024)},
+  author = {Brealy, Simon M. and Bull, Lawrence A. and Brennan, Daniel S. and Beltrando, Pauline and Sommer, Anders and Dervilis, Nikolaos and Worden, Keith},
+  editor = {Rainieri, Carlo and Gentile, Carmelo and Aenlle L{\'o}pez, Manuel},
+  year = 2024,
+  pages = {606--614},
+  publisher = {Springer Nature Switzerland},
+  address = {Cham},
+  abstract = {Population-based Structural Health Monitoring (PBSHM) aims to share information between similar machines or structures. This paper takes a population-level perspective, exploring the use of additive Gaussian processes to reveal variations in turbine-specific and farm-level power models over a collected wind farm dataset. The predictions illustrate patterns in wind farm power generation, which follow intuition and should enable more informed control and decision-making.},
+  isbn = {978-3-031-61425-5}
+}
+
+@article{brennan-canonical-form,
+  title = {On Calculating Structural Similarity Metrics in Population-Based Structural Health Monitoring},
+  author = {Brennan, Daniel S. and Rogers, Timothy J. and Cross, Elizabeth J. and Worden, Keith},
+  year = 2025,
+  journal = {Data-Centric Engineering},
+  volume = {6},
+  pages = {e24},
+  issn = {2632-6736},
+  doi = {10.1017/dce.2024.45},
+  urldate = {2025-04-15},
+  abstract = {The newly introduced discipline of Population-Based Structural Health Monitoring (PBSHM) has been developed in order to circumvent the issue of data scarcity in ``classical'' SHM. PBSHM does this by using data across an entire population, in order to improve diagnostics for a single data-poor structure. The improvement of inferences across populations uses the machine-learning technology of transfer learning. In order that transfer makes matters better, rather than worse, PBSHM assesses the similarity of structures and only transfers if a threshold of similarity is reached. The similarity measures are implemented by embedding structures as models ---Irreducible-Element (IE) models--- in a graph space. The problem with this approach is that the construction of IE models is subjective and can suffer from author-bias, which may induce dissimilarity where there is none. This paper proposes that IE-models be transformed to a canonical form through reduction rules, in which possible sources of ambiguity have been removed. Furthermore, in order that other variations ---outside the control of the modeller--- are correctly dealt with, the paper introduces the idea of a reality model, which encodes details of the environment and operation of the structure. Finally, the effects of the canonical form on similarity assessments are investigated via a numerical population study. A final novelty of the paper is in the implementation of a neural-network-based similarity measure, which learns reduction rules from data; the results with the new graph-matching network (GMN) are compared with a previous approach based on the Jaccard index, from pure graph theory.},
+  langid = {english}
+}
+
+@inproceedings{brennan-gmn-part-i,
+  title = {On {{Quantifying}} the {{Similarity}} of {{Structures}} via a {{Graph Neural Network}} for {{Population}}-Based {{Structural Health Monitoring}}},
+  booktitle = {International {{Conference}} of {{Noise}} and {{Vibration Engineering}}},
+  author = {Brennan, Daniel S and Rogers, Timothy J and Cross, Elizabeth J and Worden, Keith},
+  year = 2022,
+  pages = {9},
+  abstract = {Population-based Structural Health Monitoring (PBSHM) aims to gain additional insights into the health of a given structure when using data available across a population of similar structures, as compared to the insight available when using only data from a single structure. Before knowledge can be transferred between structures, the similarity between structures (or substructures) within the population must be established to reduce the likelihood of negative transfer. Recent research in PBSHM has developed technologies for assessing the similarity of structures, based on the idea of an Irreducible Element (IE) model and basic graph theory, with these concepts embedded in a newly-defined database schema. This current paper builds upon the aforementioned series of papers and explores the use of Graph Neural Networks (GNNs), to compute similarity measures for structures within the PBSHM database.},
+  langid = {english}
+}
+
+@inproceedings{brennan-gmn-part-ii,
+  title = {Calculating {{Structure Similarity}} via a {{Graph Neural Network}} in {{Population}}-Based {{Structural Health Monitoring}}: {{Part II}}},
+  booktitle = {International {{Modal Analysis Conference XLI}}},
+  author = {Brennan, Daniel S and Rogers, Timothy J and Cross, Elizabeth J and Worden, Keith},
+  year = 2023,
+  abstract = {Population-based Structural Health Monitoring (PBSHM), aims to gain additional insights on the health of a structure when using data available across a population of similar structures, as compared to the insight available when using only data from a single structure. Before knowledge can be transferred across structures, the similarity between structures (or substructures) within the population must be established. The first paper in this series explored the use of Graph Neural Networks (GNNs), to compute similarity measures via an Irreducible Element (IE) model representation of structures stored within the PBSHM database. Whilst the work explored so far use, a pure topological matching to determine the similarity, this paper builds upon the aforementioned research and explores the viability of matching using the recently introduced Canonical Form (CF).},
+  langid = {english}
+}
+
+@inproceedings{brennan-hawk-ie-model,
+  title = {On a Description of Aeroplanes and Aeroplane Components Using {{Irreducible Element}} Models},
+  booktitle = {International {{Modal Analysis Conference XL}}},
+  author = {Brennan, Daniel S and Mills, Robin S and Cross, Elizabeth J and Worden, Keith and Gosliga, Julian},
+  year = 2022,
+  pages = {14},
+  abstract = {Previous work has shown that the damage classification performance for a particular Structural Health Monitoring problem on aeroplane components can be improved by using transfer learning. The transfer learning was aided by generating abstract representations of the components; these abstract representations are called Irreducible Element (IE) models. Such IE models have been applied previously for real-world bridge structures, encoding expert knowledge on the construction of bridges. By encoding such knowledge, it is hoped that similar IE models imply that the two structures (or subcomponents of said structures) are physically similar enough for positive data transfer, with the potential to improve the performance of damage classification on both structures. This paper describes the process of generating an IE model for an entire aeroplane. By this process, rules of thumb for creating IE models, specific to aeroplanes, will be developed. Additionally, aeroplanes feature various materials, geometries, and functional components that are not seen in bridges. By attempting to describe an aeroplane, the list of valid geometric, material, and contextual labels within the PBSHM is expanded.},
+  langid = {english}
+}
+
+@inproceedings{brennan-ie-beams-composites,
+  title = {Expanding {{Irreducible Element}} Models: Beams and Composites},
+  booktitle = {European {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Brennan, Daniel S and Kent, Connor and Hester, David and Worden, Keith and O'Higgins, Connor},
+  year = 2024,
+  abstract = {Population-based Structural Health Monitoring (PBSHM) aspires to accumulate a deeper knowledge of a given structure's health, by harvesting available data across a range of similar structures (or substructures). Whilst each structure is represented via a unified language called an Irreducible-Element (IE) model, the comparison and similarity metrics are computed within a graph space.},
+  langid = {english}
+}
+
+@inproceedings{brennan-ie-model-schema,
+  title = {On Implementing an Irreducible Element Model Schema for {{Population}}-Based {{Structural Health Monitoring}}},
+  booktitle = {International {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Brennan, Daniel S and Gosliga, Julian and Cross, Elizabeth J and Worden, Keith},
+  year = 2021,
+  pages = {11},
+  langid = {english}
+}
+
+@inproceedings{brennan-ie-sets,
+  title = {Incorporating Specialist Engineering Knowledge into {{Irreducible Element}} Models.},
+  booktitle = {European {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Brennan, Daniel S and Hester, David and Worden, Keith and O'Higgins, Connor},
+  year = 2024,
+  abstract = {The intent of Population-based Structural Health Monitoring (PBSHM) is to gain additional insights into the health of a structure, by utilising data across a range of similar structures. Knowledge is gained for a given structure, by transferring already existing knowledge from another. To increase the likelihood that the transferred knowledge enhances, rather than hinders the target structure's knowledge, PBSHM establishes that a structural similarity exists, before knowledge transfer may occur.},
+  langid = {english}
+}
+
+@inproceedings{brennan-ims,
+  title = {On the Application of {{Population}}-Based {{SHM}} in Industry: {{Asset}} Readiness},
+  booktitle = {12th {{European Workshop}} on {{Structural Health Monitoring}}},
+  author = {Brennan, Daniel S and O'Connell, Brandon and Zhu, Zuo and Worden, Keith and Hester, David},
+  year = 2026,
+  abstract = {The methodology of Population-based Structural Health Monitoring (PBSHM) provides the framework for enhancing the overall knowledge of a structure. Structures are determined to be similar --- thus a population --- through a variety of graph-based methods. Once established, knowledge is then taken from one structure in the population to another.},
+  langid = {english}
+}
+
+@inproceedings{brennan-ji-gmn-comparison,
+  title = {A Comparison of Structural Similarity Metrics within {{Population}}-Based {{Structural Health Monitoring}}},
+  booktitle = {International {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Brennan, Daniel S and Cross, Elizabeth J and Worden, Keith},
+  year = 2023,
+  langid = {english}
+}
+
+@inproceedings{brennan-organic-database,
+  title = {Implementation of an {{Organic Database Structure}} for {{Population-Based Structural Health Monitoring}}},
+  booktitle = {Dynamics of {{Civil Structures}}, {{Volume}} 2},
+  author = {Brennan, Daniel S. and Wickramarachchi, Chandula T. and Cross, Elizabeth J. and Worden, Keith},
+  editor = {Grimmelsman, Kirk},
+  year = 2022,
+  pages = {23--41},
+  publisher = {Springer International Publishing},
+  address = {Cham},
+  doi = {10.1007/978-3-030-77143-0_3},
+  urldate = {2022-02-10},
+  abstract = {Population-based Structural Health Monitoring (PBSHM) considers grouping multiple structures into a single population, thus allowing additional insight to be gained from SHM feature data as a whole, compared to insights gained for any individual structure. Current data storage methodologies for SHM often operate from a single structure point of view. Different types of data can often be stored in different systems, files, structures and languages. This approach means that bespoke methodologies must be developed for any new SHM application, making analysing and processing of SHM data costly. The advantage of the proposed unified approach, is the facilitation of information sharing across populations of structures, a key principle in PBSHM. A generic pool of methodologies can then be developed, allowing any set of PBSHM data to be quickly and efficiently analysed and processed, bringing down the total cost of running a system.},
+  isbn = {978-3-030-77142-3 978-3-030-77143-0},
+  langid = {english}
+}
+
+@inproceedings{brennan-pbshm-assemblies,
+  title = {On the {{Assemblies}} of a {{Population}}-Based {{SHM Network}}},
+  booktitle = {International {{Modal Analysis Conference XLV}}},
+  author = {Brennan, Daniel S and Worden, Keith},
+  year = 2027,
+  abstract = {Population-based Structural Health Monitoring's (PBSHM) aspiration is to accumulate a deeper knowledge of a structure's health, by harvesting available data across a range of similar structures (or substructures). Whilst each structure is represented via a unified language called an Irreducible Element (IE) model, the comparison and similarity metrics are computed within a graph space; therefore, each structure is ultimately converted into an attributed graph before being placed in the PBSHM Framework's network of networks.},
+  langid = {english}
+}
+
+@inproceedings{brennan-pbshm-communities,
+  title = {On the {{Communities}} of a {{Population}}-Based {{SHM Network}}},
+  booktitle = {International {{Modal Analysis Conference XLIV}}},
+  author = {Brennan, Daniel S and Worden, Keith},
+  year = 2026,
+  abstract = {The aspiration of Population-based Structural Health Monitoring (PBSHM) is to accumulate a deeper knowledge of a structure's health, by harvesting available data across a range of similar structures (or substructures). Whilst each structure is represented via a unified language called an Irreducible Element (IE) model, the comparison and similarity metrics are computed within a graph space. As such, each model is subsequently converted into an Attributed Graph (AG) before being placed into the PBSHM Framework's comparison graph space; the network.},
+  langid = {english}
+}
+
+@inproceedings{brennan-structural-motifs,
+  title = {{{NetPair}}: {{Structural}} Motifs for Physical Network Distance},
+  booktitle = {International {{School}} \& {{Conference}} on {{Network Science}}},
+  author = {Brennan, Daniel S and Rogers, Timothy J and Worden, Keith and Klein, Brennan},
+  year = 2026,
+  langid = {english}
+}
+
+@phdthesis{brennan-thesis,
+  title = {Population-Based {{Structural Health Monitoring}}: The {{Network}} of {{Structures}}},
+  author = {Brennan, Daniel S.},
+  year = 2023,
+  abstract = {Structural Health Monitoring (SHM), at its core, is the process of monitoring a system or structure with the objective of utilising the acquired data to access the overall condition - the health - of the object in question. One problem of such an approach is acquiring enough data to specify the `health' state of a structure. Population-based Structural Health Monitoring (PBSHM) is a recent development within the SHM community which attempts to bypass the data bottlenecks present in the `classic' SHM scenario. The aim of PBSHM is that by monitoring multiple structures - the population - one can gain additional insights into the health of a particular structure when using population data, compared to the insights available when using only a single structure's data. PBSHM operates under the premise that learnt knowledge may be shared across structures in the population; however, before any knowledge is shared, a similarity between structures is first established, to guide if an attempt to share knowledge should occur. The work conducted in this thesis is focussed on the similarity-assessment portion of PBSHM and is divided into two parts. The first part of the thesis, focusses on developing the required language and ecosystem for determining the similarity of structures. To achieve this, a radical reconstruction of the core concepts, definitions, and language of an Irreducible Element (IE) model - the vehicle used within PBSHM to describe a structure - was required, to provide a standardised representation of structures. A novel ecosystem is then introduced to provide a shared-domain context for PBSHM similarity computations: network, framework, and database. The second part of the thesis, focusses on the problems faced during the similarity assessment process. When an IE model is curated, there is inherent author bias present within the model which introduces nuanced variations within the model. The Canonical Form is introduced as the potential vehicle for facilitating the network to adapt to these aforementioned variations. A case study is further given of generating an IE model for a real-world aircraft, a new graph notation is also introduced to enable concise pictorial representations of IE models.},
+  langid = {english},
+  school = {University of Sheffield}
+}
+
+@inbook{bull-data-centric-monitoring,
+  title = {Data-{{Centric Monitoring}} of {{Wind Farms}}},
+  booktitle = {Data {{Driven Methods}} for {{Civil Structural Health Monitoring}} and {{Resilience}}},
+  author = {Bull, Lawrence A. and Abdallah, Imad and Mylonas, Charilaos and {Avenda{\~n}o-Valencia}, Luis David and Tatsis, Konstantinos and Gardner, Paul and Rogers, Timothy J. and Brennan, Daniel S. and Cross, Elizabeth J. and Worden, Keith and Duncan, Andrew B. and Dervilis, Nikolaos and Girolami, Mark and Chatzi, Eleni},
+  year = 2023,
+  month = sep,
+  edition = {1},
+  pages = {120--180},
+  publisher = {CRC Press},
+  address = {Boca Raton},
+  doi = {10.1201/9781003306924-6},
+  urldate = {2023-11-30},
+  collaborator = {Noori, Mohammad and Rainieri, Carlo and Domaneschi, Marco and Sarhosis, Vasilis},
+  isbn = {978-1-003-30692-4},
+  langid = {english}
+}
+
+@inproceedings{bunce-end-of-a-bridge,
+  title = {Where Is the End of a {{Bridge}} (Model)?},
+  booktitle = {{{EuroDyn XII}}},
+  author = {Bunce, Andrew and Hester, David and Brennan, Daniel S},
+  year = 2023,
+  abstract = {Many novel approaches to structural health monitoring use machine learning techniques that require large data sets to train the system effectively. In an effort to enhance available data sets for bridges, for these approaches to become wider applicable, a population-based structural health monitoring (PBSHM) approach is being developed that seeks to facilitate transfer learning between notionally similar structures (i.e. sharing data). PBSHM, whilst in its infancy, has been trialled on several different structures to date. Bridges are some of the largest structures to be described with Irreducible Element (IE) Models for Attributed Graph (AG) comparisons to be carried out. For the first pool of bridges, the Canonical Form AG comparison results were indicatively positive, however, Maximum Common Subgraphs (MCS) required interrogation to tell the relevance of partial matches, highlighting the need for revisions to the bridge IE models to provide more meaningful similarity metrics.},
+  langid = {english}
+}
+
+@article{bunce-similarity-bridges,
+  title = {On Population-Based Structural Health Monitoring for Bridges: {{Comparing}} Similarity Metrics and Dynamic Responses between Sets of Bridges},
+  author = {Bunce, Andrew and Brennan, Daniel S and Ferguson, Alan and O'Higgins, Connor and Taylor, Su and Cross, Elizabeth J and Worden, Keith and Brownjohn, James and Hester, David},
+  year = 2024,
+  journal = {Mechanical Systems and Signal Processing},
+  doi = {10.1016/j.ymssp.2024.111501},
+  abstract = {Bridges are valuable infrastructure assets that are challenging and expensive to maintain. State-of-the-art data-based bridge SHM solutions look to use bridge response data for condition assessment and damage detection. Data-based SHM methods can be limited in their application as they require large datasets to train models effectively, and most bridges lack the available data for the approaches to work. Further, it would be expensive and unrealistic to collect the required datasets to employ data-based methods to entire bridge networks. Recently, a population-based structural health monitoring (PBSHM) approach was proposed that seeks to leverage the data available for SHM problems by pooling together similar structures with their datasets. The PBSHM approach could be valuable in bridge SHM, enhancing the datasets available for `populations of bridges. The PBSHM approach for assessing the similarity of bridges has been considered before and was shown to be useful for identifying similar and different bridge types. However, no data were considered in the previous work, and similarity metrics were only qualified using engineering judgement. For the PBSHM approach to be useful in bridge SHM, there is still a need to check that `similar' bridges have similar responses for transfer learning to be feasible. This paper expands upon previous work and provides originality by investigating if bridges identified as similar also exhibit similar responses. The PBSHM derived similarity metrics convey the topological similarity between structures, and mode shapes are identified as being a topologically sensitive bridge response. Therefore, a modal test campaign is carried out for a set of six real bridges, and Operational Modal Analysis is used to identify modal responses from each of the bridge decks. The Modal Assurance Criterion is used to evaluate the similarity between the mode shapes from pairs of bridges and is subsequently compared to the similarity metrics evaluated between those bridges. The similarity metrics were found to be reflective of the similarities identified between the respective bridges' mode shapes for bridges of the same and different types. The significance of this finding is that it is an important step towards validating the PBSHM comparison approach for identify similar structures where transfer learning might be attempted.},
+  langid = {english}
+}
+
+@inproceedings{delo-garteur-part-i,
+  title = {When Is a {{Bridge Not}} an {{Aeroplane}}? {{Part II}}: {{A Population}} of {{Real Structures}}},
+  shorttitle = {When Is a {{Bridge Not}} an {{Aeroplane}}?},
+  booktitle = {European {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Delo, Giulia and Bunce, Andrew and Cross, Elizabeth J. and Gosliga, Julian and Hester, David and Surace, Cecilia and Worden, Keith and Brennan, Daniel S.},
+  editor = {Rizzo, Piervincenzo and Milazzo, Alberto},
+  year = 2022,
+  volume = {254},
+  pages = {965--974},
+  publisher = {Springer International Publishing},
+  address = {Cham},
+  doi = {10.1007/978-3-031-07258-1_97},
+  urldate = {2023-07-21},
+  abstract = {Population--based Structural Health Monitoring (PBSHM), has emerged in the recent past as a means of creating diagnostic systems across populations (or fleets) of structures. This idea represents a powerful approach to solving the problem of data--scarcity in conventional SHM, where data are not available for all health states of interest. A critical element of PBSHM is a means of assessing the similarity of structures or sub--structures, so that knowledge is only transferred between structures if they are appropriately similar. One similarity measure has been developed on the basis of irreducible element models and graph theory. This idea was illustrated in the first part of this study, using highly--simplified ``schematics'' of structures -- bridges and aeroplanes. The objective of the current paper is to show how the methodology applies to complex real structures, including a Hawk T.Mk1 jet aeroplane and suspension bridges.},
+  isbn = {978-3-031-07257-4 978-3-031-07258-1},
+  langid = {english}
+}
+
+@inproceedings{delo-garteur-part-ii,
+  title = {On the Influence of Structural Attributes for Assessing Similarity in Population-Based {{Structural Health Monitoring}}},
+  booktitle = {International {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Delo, Giulia and Surace, Cecilia and Worden, Keith and Brennan, Daniel S},
+  year = 2023,
+  abstract = {The viability of many machine learning methods within Structural Health Monitoring (SHM) is often limited by the lack, or the incompleteness, of the data required for implementing these algorithms. Indeed, learning a data-based SHM predictive model usually requires the dynamic response availability for undamaged and damaged states, and the assumption that both training and test data refer to the same domain. In this framework, the population-based approach to Structural Health Monitoring (PBSHM) aims at improving the performance and the robustness of diagnostic inferences, exploiting the transfer of damage-state knowledge across a population of structures. However, sharing these data produces a meaningful inference only if the structures, and their datasets, are sufficiently similar. Therefore, an initial phase of similarity assessment becomes essential before being able to apply transfer learning algorithms. This phase shows which structures are suitable for knowledge sharing, if any, reducing the possibility of negative transfer. Some distance metrics have been proposed, exploiting abstract representations of structures, such as Irreducible Element (IE) models, and Attributed Graphs (AGs). Although these metrics can consider the structure attributes, many performed comparisons mainly concern structural topology. This study aims at broadening the application of similarity assessment, focussing on the geometrical and material differences in the distance metrics. Therefore, a heterogeneous population of laboratory-scale aircraft is analysed. These structures predominantly follow the geometry of a benchmark study conducted by the Structures and Materials Action Group (SM-AG19) of the Group for Aeronautical Research Technology in EURope (GARTEUR). The IE models of these aircraft are produced. Subsequently, Graph Matching Network (GMNs) are used to determine the similarity matrix. The structures in the Garteur population are topologically homogeneous, which enables a more accurate investigation of how attributes can influence distance metrics. This paper constitutes the first step in the Garteur structures population investigation.}
+}
+
+@inproceedings{delo-tca-garteur,
+  title = {On the {{Influence}} of {{Structural Attributes}} for {{Transferring Knowledge}} in {{Population-Based Structural Health Monitoring}}},
+  booktitle = {International {{Modal Analysis Conference XLII}}},
+  author = {Delo, Giulia and Brennan, Daniel S. and Surace, Cecilia and Worden, Keith},
+  year = 2024,
+  abstract = {The recently proposed theory of Population-Based Structural Health Monitoring (PBSHM) aims at improving diagnostic inferences, by sharing damage-state knowledge across a population of structures via transfer-learning algorithms - specifically domain adaptation. Before applying these algorithms, the similarity between structures, or substructures, should be evaluated. This assessment helps prevent negative transfer, ensuring better performance and higher robustness of data-based SHM. When structures are sufficiently similar, different transfer-learning strategies can be applied, according to the original features and the specific case study. In this framework, structural attributes play a crucial role, especially for heterogeneous populations in which the main differences can be caused by material properties, geometry or dimensions. Therefore, investigating how to consider the influence of these properties in distance metrics became necessary, and new similarity metrics have been adopted to focus on geometric features and dimensions. However, to gain a comprehensive understanding of attribute relevance, and to address it at the similarity-evaluation phase, it is necessary to evaluate the performance of transfer-learning algorithms as these structural features vary. The present work extends this research by examining the effect of material and dimension attributes on the performance of a domain adaptation method - the Transfer Component Analysis (TCA). This analysis is applied to an experimental population of laboratory-scale aircraft, comprising structures with different materials and dimensions, and similar topology. A confusion matrix is employed to compare the findings and show how these properties can influence the transfer-learning performance, especially for localised damage, thus highlighting the importance of their evaluation in the context of PBSHM.}
+}
+
+@inproceedings{gowdridge-framework-features,
+  title = {Embedding an {{Initial Transfer Learning Technology}} within a {{Population-Based SHM Framework}}},
+  booktitle = {European {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {Gowdridge, Tristan and McCulloch, Josie and Poole, Jack and Rogers, Timothy J. and Worden, Keith and Brennan, Daniel S.},
+  year = 2024,
+  abstract = {Structural health monitoring (SHM) traditionally focusses on individual structures, using custom monitoring systems tailored for each one. However, given the high costs, significant size, and utility of these structures, obtaining damage data can be difficult. Consequently, ambiguity frequently arises regarding the presence of damage within a structure. Recent literature has shown a marked trend towards the idea of transferring information from one domain to another closely related one, whether within a homogeneous or heterogeneous population setting. Yet, transfer learning is not a cure-all. In fact, when misapplied, it can yield counterproductive outcomes. This paper aims to discuss a pipeline for extracting features from raw data of different structures and performing normal condition alignment on these features within a database framework. Along the way, the practicalities of transferring information within a database framework are discussed. The current PBSHM database schema is expanded to include feature data and the desired traceability of data within PBSHM.},
+  langid = {english}
+}
+
+@inproceedings{kent-expanding-bridge-ie,
+  title = {Expanding {{IE Model Applications}} with {{Real-World Case Studies}} of {{Bridge Structures}}},
+  booktitle = {International {{Modal Analysis Conference XLII}}},
+  author = {Kent, Connor and O'Higgins, Connor and Hester, David and Brennan, Daniel S and Zhu, Zou and Taylor, Su},
+  year = 2024,
+  abstract = {Structural Health Monitoring (SHM) provides insights into the health of large civil structures, such as bridges, using data obtained by sensors. Population-based Structural Health Monitoring (PBSHM) takes this a step further, allowing engineers to gain additional insights into structural health by incorporating the sensor data obtained from a population of similar structures instead of individual structures.},
+  langid = {english}
+}
+
+@inproceedings{mcculloch-ie-builder,
+  title = {An {{Implementation}} of a {{Generalised Irreducible Element Model Builder}} for Use within a {{Population}}- Based {{Framework}}},
+  booktitle = {European {{Workshop}} on {{Structural Health Monitoring}}},
+  author = {McCulloch, Josie and Gowdridge, Tristan and Worden, Keith and Brennan, Daniel S.},
+  year = 2024,
+  abstract = {Irreducible Element (IE) models have been proposed as simple abstract representations of structures that make it easier to compare and quantify similarities between them. However, creating IE models is currently a manual and timeconsuming task. To resolve this, a new visual tool for building IE models is introduced here that is available online. In the tool, IEs are defined by simple geometric shapes that can be labelled with important information (e.g. their contextual purpose and material). Relationships between elements can also be defined, indicating how they are connected with each other and, where relevant, with the ground. As well as providing three-dimensional visualisations of IE models, the tool offers the ability to view models as an attributed graph that highlights relationships between the elements. Models are stored in a standardised JSON format, which can be used within a population-based structural health monitoring framework.},
+  langid = {english}
+}
+
+@inproceedings{ohiggins-fe-to-ie-converter,
+  title = {Converting {{Finite Element Models}} to {{Irreducible Element Models}} for Use in {{Population-Based SHM}}},
+  booktitle = {International {{Association}} for {{Bridge Maintenance}} and {{Safety}}},
+  author = {O'Higgins, Connor and Brennan, Daniel S. and Kent, Connor and Hester, David and Taylor, Sue E.},
+  year = 2024,
+  abstract = {Population-Based Structural Health Monitoring (PBSHM) has emerged as a promising approach to increase the understanding of structural health by leveraging data from a population of structures, surpassing the insights attainable from individual structures alone. For successful knowledge transfer in PBSHM, structural similarities need to be established to prevent negative transfer effects. Irreducible Element (IE) models, combined with graph theory, are the vehicles used within PBSHM to facilitate this process. This paper presents a Finite Element (FE) to Irreducible Element model converter. While FE models are conventional in civil engineering, IE models represent a novel technology tailored for PBSHM, with limited available tools for their creation. This paper details a procedure for transforming FE models into IE counterparts. By enabling the conversion of existing FE models into IE models, this tool mitigates the need for specialised IE model expertise, resulting in more accessibility and ease of adoption of PBSHM. The significance of the FE to IE converter in the field of bridge Structural Health Monitoring is that it can help bridge the gap between conventional SHM and emerging PBSHM. The conversion tool also significantly enhances the accessibility of PBSHM in the civil infrastructure industry. The converter's utilisation holds the potential to accelerate the adoption of PBSHM by enabling the incorporation of an expansive array of structures with pre-existing FE models into the PBSHM framework.},
+  langid = {english}
+}
+
+@inproceedings{ohiggins-realistic-regional-data,
+  title = {A Method for Generating a Realistic Bridge Inventory Database for a Specific Region Based on Geospatial Data},
+  booktitle = {12th {{European Workshop}} on {{Structural Health Monitoring}}},
+  author = {O'Higgins, C and Brennan, D S and Hester, D},
+  year = 2026,
+  abstract = {Population-Based Structural Health Monitoring (PBSHM) offers a new approach to asset management by leveraging data from entire populations of structures. The advancement of PBSHM methods, however, is constrained by the scarcity of comprehensive, multi-structure benchmark datasets from real-world assets. Synthetic datasets, such as the Population-based SHM Engineered Asset Resource (PEAR), have been developed to fill this gap by providing realistic structural models and data. While these datasets capture structural variability, they exist in isolation, lacking the real-world geospatial and operational context, such as location, environmental exposure, and network importance. These factors are what govern actual asset management decisions. This paper addresses the research question: How can a synthetic structural population of structures be grounded in a real-world environment using geospatial data? The paper presents a novel methodology that combines the synthetic bridge population with real-world geospatial data, successfully assigning synthetic structures to specific locations by matching structural parameters to specific geospatial constraints. The resulting dataset enables validation of PBSHM methods at the network level for a spatially defined population and facilitates new research on location-dependent tasks. This work provides a robust template for enhancing synthetic data with real-world context, thereby increasing its applicability to practical decision-making in infrastructure management.},
+  langid = {english}
+}
+
+@article{pbshm-foundations-part-five,
+  title = {Foundations of Population-Based {{SHM}}, {{Part V}}: {{Network}}, Framework and Database},
+  shorttitle = {Foundations of Population-Based {{SHM}}, {{Part V}}},
+  author = {Brennan, Daniel S. and Gosliga, Julian and Cross, Elizabeth J. and Worden, Keith},
+  year = 2025,
+  month = jan,
+  journal = {Mechanical Systems and Signal Processing},
+  volume = {223},
+  pages = {111602},
+  issn = {08883270},
+  doi = {10.1016/j.ymssp.2024.111602},
+  urldate = {2024-08-23},
+  abstract = {This paper represents the final part of a sequence on the foundations of Population-Based Structural Health Monitoring (PBSHM). The previous papers presented detailed analyses of how PBSHM can extend the functionality of `classical' single-structure SHM by leveraging information and data available across a population of structures. Two main concepts were critical in establishing the basic methodology. In the first place, it was assumed that the uplift from considering a population would only be truly present if a structure of interest could be shown to be `similar' in some sense to at least one other structure in the population. This requirement of similarity demanded the development of a principled means of measuring the degree of said similarity; this was accomplished by the proposal and design of Irreducible Element (IE) and Attributed Graph (AG) models of structures, which naturally resided in a metric space. The second key concept in PBSHM was the idea of moving inferences between structures, and the natural methodology for this was established as transfer learning. This final paper is concerned with showing how the main ideas of PBSHM can be embedded in software; in fact, this proved to be non-trivial and not a simple matter of programming. In order to embed the concepts of PBSHM within a computational framework, a number of new concepts needed to be developed -- the network, framework and database -- and these ideas are introduced within the paper. Furthermore, the development of the computational architecture revealed a number of limitations inherent in the previously-proposed base PBSHM ideas, notably in the conception of the IE model. This paper therefore provides a radical reformulation of the IE-model concept, presenting it in a new form appropriate to embedding in software. The development of new theoretical constructs proved to be so entwined with the software development issues that they are not easily separable, so new concepts and software implementation are both presented here. To avoid interrupting the narrative flow of the conceptual material, the details of many of the software `objects' are presented in a substantial appendix.},
+  langid = {english}
+}
+
+@inproceedings{pbshm-framework,
+  title = {A {{Population-Based SHM Framework}}},
+  booktitle = {Open-Source {{Scientific Computing}} in {{Structural Dynamics}}},
+  author = {Brennan, Daniel S and Gowdridge, Tristan and McCulloch, Josie and {Windus-Smith}, Tom and Rogers, Timothy J and Worden, Keith},
+  year = 2025
+}
+
+@article{pbshm-in-aerospace,
+  title = {On the Application of Population-Based Structural Health Monitoring in Aerospace Engineering},
+  author = {Brennan, Daniel S. and Gosliga, Julian and Gardner, Paul and Mills, Robin S. and Worden, Keith},
+  year = 2022,
+  month = nov,
+  journal = {Frontiers in Robotics and AI},
+  volume = {9},
+  pages = {840058},
+  issn = {2296-9144},
+  doi = {10.3389/frobt.2022.840058},
+  urldate = {2022-11-16},
+  abstract = {One of the major obstacles to the widespread uptake of data-based Structural Health Monitoring so far, has been the lack of damage-state data for the (mostly high-value) structures of interest. To address this issue, a methodology for sharing data and models between structures has been developed--               Population-Based Structural Health Monitoring               (PBSHM). PBSHM works on the principle that, if populations of structures are sufficiently similar, or share sections which can be considered similar, then data and models can be shared between them for use in diagnostic inference. The PBSHM methodology therefore relies on two key components: firstly, identifying whether structures are sufficiently similar for successful transfer of diagnostics; this is achieved by the use of an abstract representation of structures. Secondly, machine learning techniques are exploited to effectively transfer information between the structures in a way that improves damage detection and classification across the whole population. Although PBSHM has been conceived to deal with large and general classes of structures, much of the detailed developments presented so far have concerned bridges; the aim of this paper is to provide similarly detailed discussions in the aerospace context. The overview here will examine data transfer between aircraft components, as well as illustrating how one might construct an abstract representation of a full aircraft.},
+  langid = {english}
+}
+
+@inproceedings{pbshm-roles,
+  title = {A {{Methodology}} for {{Data Collection}} and {{Aggregation}} in {{Population}}-Based {{Structural Health Monitoring Ecosystems}}},
+  booktitle = {13th {{International Conference}} on {{Structural Health Monitoring}} of {{Intelligent Infrastructure}}},
+  author = {{Ren-Huang Lim}, David R. and Ferguson, Alan J. and Brennan, Daniel S. and Hester, David and Woods, Roger},
+  year = 2025,
+  langid = {english}
+}
+
+@inproceedings{pear-ie-to-fe,
+  title = {{{SoftPEAR}}: {{On Constructing Finite Element Models}} from {{Irreducible Element Models}}},
+  booktitle = {Open-Source {{Scientific Computing}} in {{Structural Dynamics}}},
+  author = {Gowdridge, Tristan and O'Higgins, Connor and Worden, Keith and Brennan, Daniel S},
+  year = 2025
+}
+
+@article{pias-dt-aggregation,
+  title = {On the Scaling of Digital Twins by Aggregation},
+  author = {Pias, Marcelo and Bull, Lawrence and Brennan, Daniel S. and Girolami, Mark and Crowcroft, Jon},
+  year = 2025,
+  journal = {Data \& Policy},
+  volume = {7},
+  pages = {e9},
+  issn = {2632-3249},
+  doi = {10.1017/dap.2024.86},
+  urldate = {2025-02-05},
+  abstract = {We discuss the emerging technology of digital twins (DTs) and the expected demands as they scale to represent increasingly complex, interconnected systems. Several examples are presented to illustrate core use cases, highlighting a progression to represent both natural and engineered systems. The forthcoming challenges are discussed around a hierarchy of scales, which recognises systems of increasing aggregation. Broad implications are discussed, encompassing sensing, modelling, and deployment, alongside ethical and privacy concerns. Importantly, we endorse a modular and peer-to-peer view for aggregate (interconnected) DTs. This mindset emphasises that DT complexity emerges from the framework of connections (Wagg et al. [2024, The philosophical foundations of digital twinning, Preprint]) as well as the (interpretable) units that constitute the whole.},
+  langid = {english}
+}
+
+@inproceedings{towards-pear,
+  title = {Towards {{PEAR}}: A {{Benchmark Dataset}} for {{Population}}-Based {{SHM}}},
+  booktitle = {International {{Modal Analysis Conference XLIII}}},
+  author = {O'Higgins, Connor and Hester, David and Worden, Keith and Brennan, Daniel S},
+  year = 2025,
+  abstract = {Population-based Structural Health Monitoring (PBSHM) is a developing approach in Structural Health Monitoring (SHM) that leverages data from multiple structure's to enhance the understanding of an individual structures health. Where traditional SHM utilises only a single structure's data, PBSHM utilises the collective knowledge from a population of structures. A pivotal component for facilitating the aforementioned collective knowledge is transfer learning: the ability to infer knowledge from a source structure to a target structure within the population. To ensure the transferred knowledge enhances rather than hinders the target structure, a degree of structural similarity is first established.},
+  langid = {english}
+}
+
+@article{wickramarachchi-graph-kernals,
+  title = {Similarity Assessment of Structures for Population-Based Structural Health Monitoring via Graph Kernels},
+  author = {Wickramarachchi, Chandula T and Gosliga, Julian and Bunce, Andrew and Brennan, Daniel S and Hester, David and Cross, Elizabeth J and Worden, Keith},
+  year = 2024,
+  month = aug,
+  journal = {Structural Health Monitoring},
+  pages = {14759217241265626},
+  issn = {1475-9217, 1741-3168},
+  doi = {10.1177/14759217241265626},
+  urldate = {2024-10-21},
+  abstract = {In population-based structural health monitoring, the aim is to make inferences about the health of structures using information from a population of other structures. It is possible to use transfer learning here, as long as the structures that are used for transfer behave similarly to each other. As a result, assessing the similarity of structures and the data collected from those structures is necessary for successful transfer. In this paper, ideas from kernel and graph theories are used to assess whether the constructional makeup of two engineering structures -- a bridge and a wind turbine, for example -- are similar or not. To the human brain, this notion may seem trivial because the intended use, construction and behaviours of these structures are vastly different. However, for a computer, automatically measuring these dissimilarities requires a whole host of information. In this paper, the aim is to use irreducible-element models and attributed graphs to represent engineering structures, and to use graph kernels to measure the similarity of these models. The proposed methods are able to compare discrete and continuous attributes of structures in polynomial time. Similarity assessments are provided for a group of toy structures as well as a case study of seven real operational bridges. The latter population is important in dealing with a class of highly complex real-world examples of civil infrastructure; the analysis also allows a discussion on which aspects of bridge construction might be responsible for structural similarity or dissimilarity.},
+  langid = {english}
+}
+
+@inproceedings{wickramarachchi-pbshm-framework,
+  title = {Towards {{Population-Based Structural Health Monitoring}}, {{Part V}}: {{Networks}} and {{Databases}}},
+  shorttitle = {Towards {{Population-Based Structural Health Monitoring}}, {{Part V}}},
+  booktitle = {Data {{Science}} in {{Engineering}}, {{Volume}} 9},
+  author = {Wickramarachchi, Chandula T. and Brennan, Daniel S. and Lin, Weijiang and Maguire, Eoghan and Harvey, Dustin Y. and Cross, Elizabeth J. and Worden, Keith},
+  editor = {Madarshahian, Ramin and Hemez, Francois},
+  year = 2022,
+  pages = {1--8},
+  publisher = {Springer International Publishing},
+  address = {Cham},
+  doi = {10.1007/978-3-030-76004-5_1},
+  urldate = {2022-02-10},
+  abstract = {Structural health monitoring (SHM) is a technique that assesses engineering structures online in order to identify damage and ultimately predict their remaining useful life. SHM therefore enables a more efficient maintenance and operational decision-making process. Traditionally, SHM has been focussed on a single structure or system. In most maintenance strategies, detected damage or defects are repaired before they can progress further. However, it is rare that one would have access to measurements from all possible damage scenarios, and particularly rare that one may have measurements of multiple site damage. As a result, studying single structures can give a limited view of the variety of damage that is possible. Population-based SHM aims to extend the effectiveness and applicability of SHM to `populations' of structures by sharing information between them, allowing engineers to obtain a much broader understanding of the damage that can occur in all structures. This paper discusses the most important aspects of using databases in population-based SHM and will also focus on the exploitation of the unique Echo framework, providing a platform for diagnostics across populations of wind turbines. The focus is on forming a data store of features using a coherent, semantically-rich labelling procedure which describes the characteristics of both the features and the structures from which they were acquired. By doing so, the aim is to improve the ease of access to informative and useful data. Gaussian process regression to predict the environmental and operational variation across a population of structures is employed here as an illustrative example of the uses of a database framework.},
+  isbn = {978-3-030-76003-8 978-3-030-76004-5},
+  langid = {english}
+}
+
+@article{worden-sheaves,
+  title = {On the {{Geometry}} of {{Population-Based Structural Health Monitoring}}: {{Part I}} - {{Sheaves}} on {{Graphs}}},
+  author = {Worden, Keith and Brennan, Daniel S. and Dardeno, Tina A. and Dervilis, Nikolaos and Poole, Jack and Rogers, Timothy J. and Tsialiamanis, George and Hughes, Aidan J.},
+  year = 2026,
+  journal = {Mechanical Systems and Signal Processing},
+  doi = {10.1016/j.ymssp.2026.114792}
+}

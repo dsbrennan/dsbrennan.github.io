@@ -1,0 +1,29 @@
+{
+    "title": "Research Visits",
+    "data": [
+        {
+            "title": "Complexity & Society Lab",
+            "subtitle": "September 2025",
+            "taglines": [
+                "Northeastern University, Massachusetts, USA",
+                "Dr. Brennan Klein"
+            ]
+        },
+        {
+            "title": "Center for Complex Network Research",
+            "subtitle": "October 2024",
+            "taglines": [
+                "Northeastern University, Massachusetts, USA",
+                "Prof. Albert-László Barabási"
+            ]
+        },
+        {
+            "title": "School of Natural and Built Environment",
+            "subtitle": "August 2024",
+            "taglines": [
+                "Queen's University Belfast",
+                "Dr. David Hester"
+            ]
+        }
+    ]
+}

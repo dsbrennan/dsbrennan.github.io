@@ -1,0 +1,33 @@
+{
+    "title": "Technical Skills",
+    "data": [
+        {
+            "title": "Programming",
+            "tagline": "Python, C, C++, C#, Java, Objective-C"
+        },
+        {
+            "title": "Data science and machine learning",
+            "tagline": "NumPy, Pandas, TensorFlow, Matplotlib, Jupyter; graph neural networks, graph matching"
+        },
+        {
+            "title": "Network science",
+            "tagline": "NetworkX, XGI; graph theory, hypergraphs, community detection, network motifs"
+        },
+        {
+            "title": "Data architecture",
+            "tagline": "SQL, MongoDB, JSON; database normalisation, data model design, 2N architecture"
+        },
+        {
+            "title": "Computing",
+            "tagline": "High-performance computing clusters, GPU acceleration with CuPy, parallelisation"
+        },
+        {
+            "title": "Software engineering",
+            "tagline": "Git/GitHub, Linux (Debian, RHEL), containerisation (Docker/Podman), UML, web frameworks (Flask, ASP.NET, Bootstrap)"
+        },
+        {
+            "title": "Delivery",
+            "tagline": "Agile and Scrum, sprint planning, LaTeX, requirements capture, technical reports, presentations to technical and non-technical audiences"
+        }
+    ]
+}

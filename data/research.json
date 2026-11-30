@@ -1,0 +1,27 @@
+{
+    "title": "Research Experience",
+    "data": [
+        {
+            "title": "Postdoctoral Research Associate",
+            "subtitle": "2022 -- Present",
+            "taglines": [
+                "School of Mechanical, Aerospace and Civil Engineering, University of Sheffield, UK",
+                "EPSRC Programme Grant (EP/W005816/1): ROSEHIPS"
+            ],
+            "content": [
+                "Lead Postdoctoral Researcher and Framework theme lead on the £6.3m EPSRC Programme Grant (ROSEHIPS), with oversight and planning of the associated work packages, deliverables, and research targets across four universities (University of Sheffield, Queen's University Belfast, University of Cambridge, and University of Exeter). Primary interface between programme management and early career researchers. Developed network science and graph neural network methods to determine the similarity between engineering structures. Led the design and development of an open-source framework for population-based structural health monitoring (PBSHM), taking it from prototype to TRL 4 and covering data modelling, database schemas, system architecture, and machine learning. Co-developed PEAR, a benchmark dataset for testing and validating PBSHM algorithms. Research visits to the Network Science Institute at Northeastern University, USA, hosted by Prof. Albert-László Barabási at the Center for Complex Network Research (2024) and Dr. Brennan Klein at the Complexity & Society Lab (2025)."
+            ]
+        },
+        {
+            "title": "PhD Researcher",
+            "subtitle": "2019 -- 2023",
+            "taglines": [
+                "Department of Mechanical Engineering, University of Sheffield, UK",
+                "EPSRC Fellowship (EP/R003645/1)"
+            ],
+            "content": [
+                "Reformulated the Irreducible Element concept, a structure-agnostic language to represent engineering structures in a graph domain, into a machine-learning-ready data schema. Architected and implemented the technical framework and shared data domains underpinning population-based structural health monitoring, delivering a working prototype of the network, framework, and database architecture for engineering knowledge. Introduced the Canonical Form representation of an Irreducible Element model to reduce user bias, improving the robustness of network similarity comparisons. Applied graph matching networks as a new similarity metric in PBSHM and extended the Irreducible Element approach to aerospace structures, including aircraft and aircraft components."
+            ]
+        }
+    ]
+}

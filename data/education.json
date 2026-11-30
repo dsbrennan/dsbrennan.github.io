@@ -1,0 +1,24 @@
+{
+    "title": "Academic Qualifications",
+    "data": [
+        {
+            "title": "PhD, Mechanical Engineering",
+            "subtitle": "2019 - 2024",
+            "taglines": [
+                "University of Sheffield, UK",
+                "Thesis: Population-based Structural Health Monitoring: the Network of Structures",
+                "Supervisors: Prof. Keith Worden and Prof. Elizabeth J. Cross",
+                "Awarded 12^th November 2024"
+            ]
+        },
+        {
+            "title": "BSc (Hons), Computer Science with Robotics (First Class)",
+            "subtitle": "2007 - 2011",
+            "taglines": [
+                "University of Nottingham, UK",
+                "Dissertation: Automated Warehouse Scheduling",
+                "Supervisor: Dr. Jason Atkin"
+            ]
+        }
+    ]
+}
