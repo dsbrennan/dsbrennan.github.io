@@ -1,0 +1,105 @@
+{% set pubs = block.data %}
+{% set section = {"id": block.id, "title": block.title or "Publications"} %}
+{% set pub_types = {
+  "journal": {"label": "Journal", "badge": "primary"},
+  "chapter": {"label": "Book chapter", "badge": "warning"},
+  "conference": {"label": "Conference", "badge": "success"},
+  "preprint": {"label": "Preprint", "badge": "secondary"},
+  "thesis": {"label": "Thesis", "badge": "danger"}
+} %}
+<section id="{{ section.id }}" class="cv-section" aria-labelledby="{{ section.id }}-title">
+  <h2 class="cv-section-title" id="{{ section.id }}-title">{{ section.title | tex }}</h2>
+
+  <div class="pub-toolbar no-print" role="search">
+    <div class="pub-filters" role="group" aria-label="Filter by type">
+      <button type="button" class="pub-filter active" data-filter="all" aria-pressed="true">All <span class="pub-filter-count">{{ pubs.total }}</span></button>
+      {% for type in pubs.types %}
+        <button type="button" class="pub-filter" data-filter="{{ type.key }}" aria-pressed="false">{{ pub_types[type.key].label }} <span class="pub-filter-count">{{ type.count }}</span></button>
+      {% endfor %}
+    </div>
+    <label class="pub-search">
+      {{ icon("search") }}
+      <span class="visually-hidden">Search publications</span>
+      <input type="search" class="form-control pub-search-input" placeholder="Search titles, authors, venues…" autocomplete="off">
+    </label>
+  </div>
+  <p class="pub-status" aria-live="polite"></p>
+
+  {% for group in pubs.years %}
+    <section class="pub-year" aria-labelledby="{{ section.id }}-{{ group.year }}">
+      <h3 class="pub-year-title" id="{{ section.id }}-{{ group.year }}">{{ group.year }} <span class="pub-year-count">{{ group["items"] | length }}</span></h3>
+      <ol class="pub-list">
+        {% for pub in group["items"] %}
+          {% set kind = pub_types[pub.type] %}
+          {% set v = pub.venue %}
+          {% set show_pages = v.pages and (pub.type == "journal" or "–" in v.pages or "-" in v.pages) %}
+          {% set venue %}
+            {%- if pub.type in ("journal", "preprint") -%}
+              <em>{{ v.journal or "Preprint" }}</em>
+              {%- if v.volume or v.number or show_pages -%}
+                , {{ v.volume }}{% if v.number %}({{ v.number }}){% endif %}{% if show_pages %}{{ ":" if v.volume or v.number else "" }}{{ v.pages }}{% endif %}
+              {%- endif -%}
+              {%- if pub.type == "preprint" and v.eprint -%}
+                , {{ v.archive }}:{{ v.eprint }}
+              {%- endif -%}
+            {%- elif pub.type in ("conference", "chapter") -%}
+              {%- if v.booktitle -%}
+                In <em>{{ v.booktitle }}</em>
+              {%- endif -%}
+              {%- if show_pages -%}
+                {{ ", " if v.booktitle else "" }}pp.&nbsp;{{ v.pages }}
+              {%- endif -%}
+              {%- if pub.type == "chapter" and v.publisher -%}
+                {{ ", " if v.booktitle or show_pages else "" }}{{ v.publisher }}
+              {%- endif -%}
+            {%- elif pub.type == "thesis" -%}
+              {{ "PhD thesis" if v.entry_type == "phdthesis" else "Thesis" }}
+              {%- if v.school -%}
+                , {{ v.school }}
+              {%- endif -%}
+            {%- endif -%}
+          {% endset %}
+          {% set search = [pub.title, pub.authors | map(attribute="display") | join(" "), venue, pub.year, kind.label] | join(" ") %}
+          <li class="pub" id="pub-{{ pub.key }}" data-type="{{ pub.type }}" data-search="{{ search | striptags | lower }}">
+            <div class="pub-badges">
+              <span class="badge pub-badge text-{{ kind.badge }}-emphasis bg-{{ kind.badge }}-subtle border border-{{ kind.badge }}-subtle">{{ kind.label }}</span>
+              {% if pub.accepted %}
+                <span class="badge pub-badge text-body-secondary border">Accepted</span>
+              {% endif %}
+            </div>
+            <h4 class="pub-title">{{ pub.title }}</h4>
+            <p class="pub-authors">
+              {%- for author in pub.authors -%}
+                {%- if not loop.first %}{{ "," if loop.length > 2 else "" }} {% endif -%}
+                {%- if loop.last and loop.length > 1 %}and {% endif -%}
+                {%- if author is person(profile.name) -%}<strong class="me">{{ author.display }}</strong>{%- else -%}{{ author.display }}{%- endif -%}
+              {%- endfor -%}
+            </p>
+            <p class="pub-venue">{{ venue }}{% if venue %}, {% endif %}{{ pub.year }}</p>
+            <div class="pub-actions no-print">
+              {% if pub.link %}
+                <a class="pub-action" href="{{ pub.link[0] }}" target="_blank" rel="noopener noreferrer">{{ icon("box-arrow-up-right") }}<span>{{ pub.link[1] }}</span></a>
+              {% endif %}
+              {% if pub.abstract and pub.type == "journal" %}
+                <button class="pub-action" type="button" data-bs-toggle="collapse" data-bs-target="#abs-{{ pub.key }}" aria-expanded="false" aria-controls="abs-{{ pub.key }}">{{ icon("file-earmark-text") }}<span>Abstract</span></button>
+              {% endif %}
+              <button class="pub-action" type="button" data-bs-toggle="collapse" data-bs-target="#bib-{{ pub.key }}" aria-expanded="false" aria-controls="bib-{{ pub.key }}">{{ icon("quote") }}<span>BibTeX</span></button>
+            </div>
+            {% if pub.abstract and pub.type == "journal" %}
+              <div class="collapse" id="abs-{{ pub.key }}">
+                <p class="pub-abstract">{{ pub.abstract }}</p>
+              </div>
+            {% endif %}
+            <div class="collapse" id="bib-{{ pub.key }}">
+              <div class="pub-bibtex">
+                <button type="button" class="pub-copy" data-copy="#bibsrc-{{ pub.key }}">Copy</button>
+                <pre id="bibsrc-{{ pub.key }}"><code>{{ pub.bibtex }}</code></pre>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+  <p class="pub-empty" hidden>No publications match your search.</p>
+</section>

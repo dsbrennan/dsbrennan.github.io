@@ -1,0 +1,7 @@
+{% extends "templates/base.html" %}
+
+{% block content %}
+  {% for block in blocks %}
+    {% include block.template %}
+  {% endfor %}
+{% endblock %}

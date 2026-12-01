@@ -1,0 +1,16 @@
+{% set section = {"id": block.id, "title": block.data.get("title") or block.title or "", "data": block.data.data} %}
+<section id="{{ section.id }}" class="cv-section" aria-labelledby="{{ section.id }}-title">
+  <h2 class="cv-section-title" id="{{ section.id }}-title">{{ section.title | tex }}</h2>
+  <dl class="skills">
+    {% for item in section.data %}
+      <div class="skills-row">
+        <dt>{{ item.title | tex }}</dt>
+        <dd>
+          {% for part in (item.tagline | plain).split(";") %}
+            <span class="skills-group">{{ part | trim }}</span>
+          {% endfor %}
+        </dd>
+      </div>
+    {% endfor %}
+  </dl>
+</section>
